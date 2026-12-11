@@ -59,5 +59,10 @@ class HashTable {
         }
     }
 };
+class SuffixHashTable extends HashTable{
+    hashF(key){
+        return super.hashF(key.slice(3))
+    }
+};
 
-if (typeof module !== "undefined") module.exports = {HashTable};
+if (typeof module !== "undefined") module.exports = {HashTable, SuffixHashTable};

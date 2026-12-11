@@ -1,6 +1,6 @@
 const dict = new HashTable();
 for (const w of words) dict.set(w, true);
-const answerTable = new HashTable(9);
+const answerTable = new SuffixHashTable(9);
 for (const w of ANSWERS) answerTable.set(w, true);
 let answer = ANSWERS[Math.floor(Math.random()*ANSWERS.length)]
 let guesses = [];
@@ -166,6 +166,7 @@ function useHint(){
     hintUsed = true;
     maxTries -= HINT_COST;
     hintWords = answerTable.keysInBucket(answer);
+    hintWords.sort((a, b) => a.slice(3).localeCompare(b.slice(3))); // ижил төгсгөлтэй үгсийг хажуу хажууд нь
     console.log('Hint ашиглалаа!');
     hintelem.textContent = "Bucket #" + answerTable.hashF(answer) + " (" + hintWords.length + " үг)";
     hintbtn.disabled = true;
