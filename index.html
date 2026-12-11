@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="mn">
+    <head>
+        <meta charset="utf-8">
+        <title>Монгол Wordle</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="layout">
+            <div id="menu">
+                <h1>Монгол Wordle</h1>
+
+                <h3>🎯 Зорилго</h3>
+                <p>5 үсэгтэй үгийг 6 оролдлогоор таа.</p>
+
+                <h3>🎨 Өнгө</h3>
+                <p>🟩 Үсэг зөв, байрлал зөв<br>🟨 Үсэг байгаа, байрлал буруу<br>⬛ Ийм үсэг үгэнд алга<br>Үгийн эхний 2 үсгийн өнгөний мэдээлэл харагдахгүй</p>
+
+                <h3>🔑 Hash сэжүүр</h3>
+                <p>
+                    Нууц үгс 9 bucket-тай hash table-д хадгалагдсан байгаа.
+                    Сэжүүрийн товч дээр дарвал нууц үгийн bucket болон тэнд
+                    collision болсон үгс харагдана.
+                    <span style="display: block;">Үнэ нь: <b>2 оролдлого</b>.</span>
+                </p>
+                <button id="newBtn">Шинээр тоглох</button>
+            </div>
+            <div id="game">
+                <div id="board"></div>
+                <p id="msg"></p>
+                <div id="keyboard"></div>
+            </div>
+            <div id="side">
+                <button id="hintBtn">Hash сэжүүр</button>
+                <p id="hintTitle"></p>
+                <ul id="hintList"></ul>
+            </div>
+        </div>
+
+        <script src="hashtable.js"></script>
+        <script src="words.js"></script>
+        <script src="game.js"></script>        
+    </body>
+</html>
