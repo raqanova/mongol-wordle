@@ -2,7 +2,7 @@
 
 Гараар хэрэгжүүлсэн **Hash Table** дээр ажилладаг монгол хэлний Wordle тоглоом. Hash table-ийн collision нь тоглоомын сэжүүр болдог.
 
-▶️ **Тоглох:**
+▶️ **Тоглох:** https://raqanova.github.io/mongol-wordle/
 
 ![Тоглоомын дэлгэц](screenshots/gameplay.png)
 
